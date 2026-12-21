@@ -24,7 +24,7 @@ A comprehensive collection of educational, informational, and networking resourc
 ## User Groups
 
 - **[Twin Cities Systems Management User Group (TCSMUG)](https://tcsmug.org)** - In-Person only user group that meets monthly covering a wide variety of endpoint management technologies. Hosted at Microsoft Technology Center in Edina, MN **[Join our Discord](https://discord.gg/QZwbW9Z6ya)**
-- **[Northwest System Center User Group (NWSCUG)](https://nwscug.org/)** - Virtual and in-person user group hosted at Microsoft Technology Center in Bellevue, WA
+- **[Northwest System Center User Group (NWSCUG)](https://nwscug.org/events-calendar/)** - Hybrid (in-person + Teams) user group meeting every other month in the Seattle/Bellevue/Redmond area, focused on Intune, Windows management and security, Microsoft Graph, and AI for endpoint management
 - **[Research Triangle PowerShell Users Group](https://www.meetup.com/research-triangle-powershell-users-group/)** - The Research Triangle PowerShell Users Group is a community of IT administrators, engineers, managers, devops engineers, developers and anyone that has the interest to learn more about PowerShell and automation.
 - **[World of EUC](https://worldofeuc.org/)** - Various meetups around the US and Europe
 - **[Workplace Ninjas User-Group UK](https://www.meetup.com/wpninjasuk/)** - We aim to bring together like-minded people to discuss and learn about Microsoft Cloud Management, Security, Identity and Endpoints.
